@@ -1,0 +1,10 @@
+Video URL:
+https://abdul3ksalm.github.io/player/?list=https://raw.githubusercontent.com/abdul3ksalm/2748dd7a43343ad6/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://abdul3ksalm.github.io/player/?list=https://raw.githubusercontent.com/abdul3ksalm/2748dd7a43343ad6/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng ([Deadtoons]): https://user-images.dizzyhost.tech/subtitles/76f9e4885f6f73a00949039ca5f4f229.ass
+  - eng ([Deadtoons]): https://user-images.dizzyhost.tech/subtitles/2cce3851741c404fce85452ba2b56efa.ass
+  - eng ([Deadtoons]): https://user-images.dizzyhost.tech/subtitles/2e79c87a54811d67d120f7bc21267868.ass
